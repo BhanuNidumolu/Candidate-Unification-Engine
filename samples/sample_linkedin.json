@@ -1,0 +1,38 @@
+{
+  "full_name": "Nidumolu Bhanu Prasad",
+  "emails": ["bhanunidumolu@gmail.com"],
+  "phones": ["+916305065459"],
+  "links": {
+    "linkedin": "https://linkedin.com/in/bhanunidumolu",
+    "github": "https://github.com/bhanunidumolu"
+  },
+  "skills": ["Java", "Spring Boot", "FastAPI", "Kafka", "MongoDB", "Docker", "AWS", "Redis", "React"],
+  "education": [
+    {
+      "institution": "VIT Amaravati",
+      "degree": "B.Tech",
+      "field": "CSE",
+      "start": "2018-07",
+      "end": "2022-05",
+      "gpa": 8.7
+    }
+  ],
+  "experience": [
+    {
+      "title": "Backend Developer",
+      "company": "Tech Corp",
+      "start": "2022-06",
+      "end": "2024-03",
+      "description": "Developed backend microservices using Java and Spring Boot. Maintained REST APIs and processed stream data using Kafka.",
+      "location": "Bangalore, India"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Innovate LLC",
+      "start": "2024-04",
+      "end": "present",
+      "description": "Built high-performance APIs with FastAPI and integrated MongoDB database. Managed Docker deployments on AWS ECS.",
+      "location": "Hyderabad, India"
+    }
+  ]
+}

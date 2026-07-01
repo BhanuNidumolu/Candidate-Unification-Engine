@@ -1,0 +1,27 @@
+Nidumolu Bhanu Prasad
+Email: bhanunidumolu@gmail.com
+Phone: +91 63050 65459
+LinkedIn: https://linkedin.com/in/bhanunidumolu
+GitHub: https://github.com/bhanunidumolu
+
+EXPERIENCE
+
+Software Engineer
+Innovate LLC
+2024-04 to present
+Built high-performance APIs with FastAPI and integrated MongoDB database. Managed Docker deployments on AWS ECS.
+
+Backend Developer
+Tech Corp
+2022-06 to 2024-03
+Developed backend microservices using Java and Spring Boot. Maintained REST APIs and processed stream data using Kafka.
+
+EDUCATION
+
+B.Tech in CSE
+VIT Amaravati
+2018-07 to 2022-05
+GPA: 8.7/10
+
+SKILLS
+Java, Spring Boot, FastAPI, Kafka, MongoDB, Docker, AWS, Redis, React, Kubernetes, ML, JS, k8s, DL, NLP

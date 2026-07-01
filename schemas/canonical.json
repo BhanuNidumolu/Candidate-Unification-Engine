@@ -1,0 +1,145 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CanonicalCandidateProfile",
+  "type": "object",
+  "properties": {
+    "full_name": {
+      "type": ["string", "null"]
+    },
+    "emails": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "email"
+      }
+    },
+    "phones": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "links": {
+      "type": "object",
+      "properties": {
+        "linkedin": {
+          "type": ["string", "null"]
+        },
+        "github": {
+          "type": ["string", "null"]
+        }
+      },
+      "additionalProperties": false,
+      "required": ["linkedin", "github"]
+    },
+    "skills": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "education": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "institution": {
+            "type": "string"
+          },
+          "degree": {
+            "type": "string"
+          },
+          "field": {
+            "type": "string"
+          },
+          "start": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}$"
+          },
+          "end": {
+            "type": "string",
+            "pattern": "(^\\d{4}-\\d{2}$|^present$)"
+          },
+          "gpa": {
+            "type": ["number", "null"]
+          }
+        },
+        "required": ["institution", "degree", "field", "start", "end", "gpa"],
+        "additionalProperties": false
+      }
+    },
+    "experience": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "company": {
+            "type": "string"
+          },
+          "start": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}$"
+          },
+          "end": {
+            "type": "string",
+            "pattern": "(^\\d{4}-\\d{2}$|^present$)"
+          },
+          "description": {
+            "type": "string"
+          },
+          "location": {
+            "type": ["string", "null"]
+          }
+        },
+        "required": ["title", "company", "start", "end", "description", "location"],
+        "additionalProperties": false
+      }
+    },
+    "confidence": {
+      "type": "object",
+      "properties": {
+        "overall": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "per_field": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 1.0
+          }
+        }
+      },
+      "required": ["overall", "per_field"]
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "errors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "full_name",
+    "emails",
+    "phones",
+    "links",
+    "skills",
+    "education",
+    "experience",
+    "provenance",
+    "errors"
+  ],
+  "additionalProperties": false
+}

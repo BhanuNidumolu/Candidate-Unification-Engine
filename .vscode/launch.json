@@ -1,0 +1,51 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "CLI: Parse Single TXT",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "main.py",
+      "args": [
+        "--input",
+        "samples/sample_resume.txt",
+        "--output",
+        "profile_txt.json",
+        "--verbose"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "CLI: Merge PDF & JSON with Config",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "main.py",
+      "args": [
+        "--input",
+        "samples/sample_resume.pdf",
+        "--input",
+        "samples/sample_linkedin.json",
+        "--config",
+        "schemas/example_config.json",
+        "--output",
+        "profile_merged_projected.json",
+        "--verbose"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run All Tests",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "unittest",
+      "args": [
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_*.py"
+      ],
+      "console": "integratedTerminal"
+    }
+  ]
+}

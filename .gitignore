@@ -1,0 +1,21 @@
+# Virtual Environment
+env/
+venv/
+ENV/
+
+# Python Caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+
+# VS Code Configurations
+.vscode/settings.json
+
+# Local outputs / logs
+profile_txt.json
+profile_merged_projected.json
+*.log
